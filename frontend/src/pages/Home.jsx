@@ -21,8 +21,12 @@ function Home() {
         formData.symptoms,
         currentUser?.uid
       )
-      
-      setAnalysis(result)
+
+      // Extract analysis from response
+      const analysisData = result.success ? result.analysis : result
+      setAnalysis(analysisData)
+
+      console.log('Analysis result:', analysisData)
       
       // Save query to database if user is logged in
       if (currentUser) {

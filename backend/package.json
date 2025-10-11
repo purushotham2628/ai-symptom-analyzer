@@ -16,7 +16,6 @@
     "dotenv": "^16.3.1",
     "mongoose": "^8.0.3",
     "@google/generative-ai": "^0.2.1",
-    "@googlemaps/google-maps-services-js": "^3.3.42",
     "express-rate-limit": "^7.1.5",
     "compression": "^1.7.4"
   },
