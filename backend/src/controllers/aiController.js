@@ -43,7 +43,7 @@ Important guidelines:
 Analyze the symptoms and respond with valid JSON only.
 `;
 
-  const model = genAI.getGenerativeModel({ model: "gemini-1.5-pro" });
+  const model = genAI.getGenerativeModel({ model: "models/gemini-2.5-flash" });
   let attempt = 0;
   const maxRetries = 3;
 

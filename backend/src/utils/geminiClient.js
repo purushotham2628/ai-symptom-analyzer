@@ -7,7 +7,7 @@ class GeminiClient {
     }
 
     this.genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY)
-    this.model = this.genAI.getGenerativeModel({ model: 'gemini-pro' })
+    this.model = this.genAI.getGenerativeModel({ model: 'models/gemini-2.5-flash' })
   }
 
   // Generate content with automatic retry on quota errors
